@@ -10,6 +10,7 @@ Source: https://www.curseforge.com/minecraft/modpacks/journey-to-the-core
 * Requires Forge version 10.13.4.1614 **_(included)_**
 * The "server pack" from Curseforge **_(included)_**
 * The missing mod required to launch that the pack requests is _[1.7.10]bspkrsCore-universal-6.15_ **_(included)_**
+* OptiFine_1.7.10_HD_U_E7 **_(included)_**
   
 * Sphax PureBDCraft (64x) texture pack + modpack addon (also 64x) **_(included)_**
     * Originally from: https://bdcraft.net/ and only included for the sake of convenience
